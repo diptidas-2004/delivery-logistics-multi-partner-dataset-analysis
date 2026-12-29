@@ -1,0 +1,14 @@
+{
+  "rows": 3600,
+  "columns": 15,
+  "missing_values": 0,
+  "overall_otif_pct": 77.08,
+  "top_otif_partner": "BlueDart Express",
+  "top_otif_pct": 83.82,
+  "lowest_cost_partner": "Shadowfax LastMile",
+  "lowest_cost_inr": 110.48,
+  "metro_avg_otif_pct": 84.98,
+  "rural_avg_otif_pct": 60.87,
+  "partner_chi2_p": 1.11952707848714e-08,
+  "zone_chi2_p": 1.2002795892432142e-30
+}
